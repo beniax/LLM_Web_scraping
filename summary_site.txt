@@ -1,0 +1,9 @@
+*picks apart website's links* 
+
+AI Engineering Core Track - LLM Engineering is an 8-week online course where participants "build a number of chunky commercial projects" and create an Agentic AI solution. However, it seems like the developer (aka instructor) has also learned from past mistakes, as evidenced by the updates they've made to their course (in addition to the new name). 
+
+*notices links to previous versions of videos*: They mention updating the content frequently ("a swap-in replacement for the original videos") while keeping the existing ones consistent. The developer aims to balance these updates with creating engaging new content, so students don't find it too disrupting.
+
+*begins analyzing other pages*: News and updates have been rolled out in 2026, which might be relevant if anyone wants to know what's happening in the world of AI engineering.
+
+*notices about author being "a year older, sadly no wiser"*, as a humorous aside. However, it seems like they've made an effort to level up (newer models, more tricks) while still maintaining clarity and coherence in their teaching style. 
